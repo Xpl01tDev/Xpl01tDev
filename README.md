@@ -2,24 +2,23 @@
 
 ### 🔐 Learning Cybersecurity & Ethical Hacking
 
-Just someone interested in computers, security, and figuring out how things work behind the scenes.
+I want to become an cybersecurity engineer.
 
 ---
 
 ## 👤 About Me
 
 - 🔎 **Known as:** Xpl01t
-- 🔐 Interested in cybersecurity and ethical hacking
-- 🐧 Learning Linux, especially Arch Linux
-- 🐍 I code mostly in python
-- 🌐 Interested in networking, web security, and penetration testing
-- 🧪 Experimenting with labs, CTFs, and security tools
+- ⚔️ Interested in cybersecurity.
+- 🐧 I work in both linux and windows.
+- 🐍 I code mostly in python and learning c++
+- 🌐 Interested in how systems work and are exploited.
 
 ---
 
 ## 🧠 Interests
 
-- 🔐 Cybersecurity & Ethical Hacking
+- ⚔️ Cybersecurity.
 - 🐧 Linux
 - 🌐 Networking
 - 🐍 Coding
@@ -47,8 +46,8 @@ Just someone interested in computers, security, and figuring out how things work
 - [x] Learn networking properly
 - [x] Document my projects and what I learn
 - [x] Get better at CTF's and other labs
+- [ ] Master C++ 
 - [ ] Mastering web security
-- [ ] Master C++
 - [ ] Get a job at cybersecurity
 
 ---
@@ -56,8 +55,6 @@ Just someone interested in computers, security, and figuring out how things work
 ## 🚀 Currently Learning
 
 - 🐍 C++
-- 🕸️ Web application security
-- 💰 Bug Bounty Hunting
 
 ---
 
@@ -88,4 +85,5 @@ You'll find my projects here on this page below.
 
 - 🌐 **Website:** [**xpl01tt.dev**](https://xpl01tt.dev/)
 - 🎵 **TikTok:** [**@xpl01tt**](https://www.tiktok.com/@xpl01tt)
+- 💬 **Discord** [**D E C R Y P T E D**](https://discord.gg/2FU9qZzDe) or [**TREACHED**](https://discord.com/treached)
 ---
