@@ -85,5 +85,5 @@ You'll find my projects here on this page below.
 
 - 🌐 **Website:** [**xpl01tt.dev**](https://xpl01tt.dev/)
 - 🎵 **TikTok:** [**@xpl01tt**](https://www.tiktok.com/@xpl01tt)
-- 💬 **Discord** [**D E C R Y P T E D**](https://discord.gg/2FU9qZzDe) or [**TREACHED**](https://discord.com/treached)
+- 💬 **Discord** [**D E C R Y P T E D**](https://discord.gg/2FU9qZzDe) or [**TREACHED**](https://discord.gg/treached)
 ---
